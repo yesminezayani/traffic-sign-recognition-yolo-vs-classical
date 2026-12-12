@@ -100,4 +100,3 @@ if not args.no_display:
     cv2.imshow("gauche: candidats | droite: masques (R=rouge B=bleu J=jaune)",
                cv2.resize(out, None, fx=s, fy=s))
     cv2.waitKey(0)
-  """hh"""
